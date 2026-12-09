@@ -73,51 +73,320 @@ const DATA = {
     {
       title: "Inventory Management System",
       desc: "A web-based inventory management system developed using Node.js and MySQL to manage products, suppliers, and transactions efficiently. The system includes features such as authentication, product management, transaction tracking (stock in/out), and real-time dashboard analytics. It also integrates Cloudinary for media handling and provides reporting features such as printable dashboards and transaction logs.",
-      tags: ["NodeJS", "MYSQL", "Express.js", "Cloudinary"],
-      img: "./images/inventory.png"
-    },
 
+      tags: ["NodeJS", "MYSQL", "Express.js", "Cloudinary"],
+      img: "./images/inventory.png",
+
+      overview: "Managing inventory manually can make it difficult to keep track of product availability, supplier information, and stock movements. This project aims to simplify inventory operations through a centralized web-based system that organizes product data, records incoming and outgoing transactions, and provides clearer stock monitoring.",
+
+      features: [
+        {
+          name: "Authentication",
+          description: "Provide secure access to the inventory management system."
+        },
+        {
+          name: "Product & Supplier Management",
+          description: "Manage product information, categories, and stock details. Organize and maintain supplier information."
+        },
+        {
+          name: "Stock Transactions",
+          description: "Record incoming and outgoing stock transactions."
+        },
+        {
+          name: "Dashboard Analytics",
+          description: "Monitor inventory information and stock activities through dashboard summaries."
+        },
+        {
+          name: "Reporting",
+          description: "Generate printable dashboards and transaction logs."
+        }
+      ],
+
+      links: [
+        {
+          name: "Documentation (PDF)",
+          description: "Explore the project documentation, system design, database structure, and development process.",
+          url: "./documentation/inventory.pdf"
+        },
+        {
+          name: "Source Code Repository",
+          description: "Explore the source code and implementation on GitHub.",
+          url: "https://github.com/carolsndra/UTS-Hosting"
+        }
+      ]
+    },
     {
       title: "Interactive Exploration Game\n(Ucup Menjelajah Nusantara)",
-      desc: "An interactive exploration game built with ReactJS where players navigate across multiple locations such as beaches, mountains, lakes, temples, and homes. The game integrates dynamic mechanics including character status management (hunger, energy, happiness, cleanliness), inventory systems, and time-based events. Players must balance resources while completing activities, exploring areas, and collecting items to achieve optimal daily scores.",
+      desc: "An interactive exploration game built with ReactJS where players navigate across five locations: beaches, mountains, lakes, temples, and homes. Players manage character conditions, inventory, and time-based events while completing activities and collecting items to achieve optimal daily scores.",
       tags: ["ReactJS", "JavaScript", "CSS", "Game Logic"],
-      img: "./images/ucup.png"
-    },
+      img: "./images/ucup.png",
 
+      overview: "Ucup Menjelajah Nusantara is an educational exploration game developed using ReactJS. Players explore different locations, complete activities, and manage their character's conditions and resources. The game combines interactive exploration with resource management and a daily scoring system.",
+
+      features: [
+        {
+          name: "Multi-Location Exploration",
+          description: "5 different locations: beaches, mountains, lakes, temples, and homes, each offering unique areas and activities."
+        },
+        {
+          name: "Character Status Management",
+          description: "Maintain hunger, energy, happiness, and cleanliness while managing the character's money throughout the game."
+        },
+        {
+          name: "Interactive Activities",
+          description: "Complete 36 activities across different locations, each with unique durations and effects on character status."
+        },
+        {
+          name: "Inventory System",
+          description: "Collect, store, and use various items to unlock or perform specific activities during exploration."
+        },
+        {
+          name: "Fast Forward",
+          description: "Speed up ongoing activities to reduce their duration while advancing the in-game time."
+        },
+        {
+          name: "Daily Scoring System",
+          description: "Earn daily scores based on character status, collected items, explored locations, and completed activities."
+        }
+      ],
+
+      links: [
+        {
+          name: "Documentation (PDF)",
+          url: "./documentation/ucup.pdf"
+        }
+      ]
+    },
     {
       title: "UMN ECO 2026",
-      desc: "A collaborative event website developed for UMN ECO 2026, combining frontend development with an initial UI/UX concept. I worked on the website's visual direction, created supporting visual assets, and collaborated with the visual team to refine the final design.",
-      tags: ["Frontend", "Team Collaboration", "UI/UX"],
-      img: "./images/eco.png"
+      desc: "A collaborative event website developed for UMN ECO 2026, combining frontend development with an initial UI/UX concept. I contributed to the website's visual direction, created supporting visual assets, and collaborated with the visual team to refine the final design.",
+      tags: ["Frontend", "ReactJS", "UI/UX", "Team Collaboration"],
+      img: "./images/eco.png",
+
+      overview: "An event website developed to present and communicate a series of environmental-themed events organized by UMN ECO 2026. The website provides visitors with information about event activities, schedules, and upcoming programs through an engaging visual interface.",
+
+      features: [
+        {
+          name: "Event Showcase",
+          description: "Present UMN ECO 2026 event series through visual sections featuring event names, themes, and supporting images."
+        },
+        {
+          name: "Event Information Detail & Galery",
+          description: "Provide visitors with essential event details, including descriptions, schedules, dates, locations and documentations."
+        },
+        {
+          name: "Upcoming Events",
+          description: "Display upcoming event announcements to keep visitors informed about the next UMN ECO 2026 activities."
+        }
+      ],
+
+      links: [
+        {
+          name: "Live Website",
+          url: "https://umneco-2026.vercel.app/events",
+        },
+        {
+          name: "Source Code Repository",
+          url: "https://github.com/codezeros18/UMNECO2026",
+        }
+      ]
     },
 
     {
       title: "ReVamp RealBudget Application",
-      desc: "RealBudget is a personal finance application redesigned to improve usability through an envelope budgeting approach. It helps users manage their monthly income by allocating funds into different spending categories, tracking transactions, monitoring remaining budgets, and viewing spending analytics. Initially developed as a UI/UX redesign project, RealBudget was further developed into an Android application using Kotlin and Jetpack Compose, with Supabase integration for database management. Cr: RealBudget on PlayStore.",
-      tags: ["UI/UX", "Kotlin", "Supabase"],
-      img: "./images/realBudget.png"
-    },
+      desc: "RealBudget is a personal finance application redesigned around the envelope budgeting method. It helps users allocate monthly income into different spending categories, track expenses, monitor remaining budgets, and analyze spending patterns. Initially developed as a UI/UX redesign and Android application project, it was further enhanced after the midterm phase with Supabase integration for database management.",
+      tags: ["Kotlin", "Jetpack Compose", "Supabase", "UI/UX"],
+      img: "./images/realBudget.png",
 
+      overview: "RealBudget is a personal finance application designed to help users manage their money through an envelope budgeting approach. The project began as a UI/UX redesign and Android application development project, then continued with Supabase integration to support database management.",
+
+      features: [
+        {
+          name: "Envelope Budgeting",
+          description: "Allocate monthly income into different spending categories, such as Food, Transportation, Entertainment, Education, Housing, Health, Pets, and Emergency Funds."
+        },
+        {
+          name: "Transaction Management & History",
+          description: "Record and review expenses made from individual budget envelopes and through All Transaction list."
+        },
+        {
+          name: "Spending Analytics",
+          description: "Visualize budget distribution and monitor spending progress across different categories through analytics."
+        },
+        {
+          name: "Account Center",
+          description: "Access account-related information, frequently asked questions, and personal reminder management."
+        },
+        {
+          name: "Budget Notifications",
+          description: "Receive Android push notifications for budget alerts and saved reminders."
+        },
+        {
+          name: "Database Integration",
+          description: "Integrate Supabase in the post-midterm development phase to support application data management."
+        }
+      ],
+
+      links: [
+        {
+          name: "Application Demo Video",
+          url: "https://youtu.be/pugg9FAijO4"
+        },
+        {
+          name: "UI/UX Design (Figma)",
+          url: "https://www.figma.com/proto/DoEd6UxL548DoAvxa7zEiH/HCI?node-id=37-12&t=nt8Ys2c6QaOiBJkd-1"
+        }
+      ]
+    },
+    {
+      title: "HabitTrack",
+      desc: "Designed a gamified habit-tracking application that helps users build consistent daily routines through activity tracking, challenges, rewards, and social interaction. The project focuses on combining habit management with motivational features such as achievement badges, streaks, points, and leaderboards to encourage users to maintain positive habits.",
+      tags: ["UI/UX", "Figma", "Prototyping"],
+      img: "./images/habitrack.png",
+
+      overview: "HabitTrack is a habit-tracking application concept designed to help users develop and maintain positive daily routines. By combining daily habit tracking, gamified challenges, progress analytics, and social features, the application aims to make personal habit development more engaging and motivating.",
+
+      features: [
+        {
+          name: "Daily Habit Tracking",
+          description: "Track daily routines through interactive checklists, including Sleep, Drink Water, Study, Exercise, and Eat Healthy."
+        },
+        {
+          name: "Habit Challenges",
+          description: "Participate in activities such as No Phone Challenge, Walk Challenge, Journaling Challenge, and Best Runners to encourage healthy routines."
+        },
+        {
+          name: "Points & Rewards System",
+          description: "Earn points by completing habits and challenges, providing additional motivation to maintain consistent daily activities."
+        },
+        {
+          name: "Friends & Social Interaction",
+          description: "Connect with other users by entering their friend ID or sharing invitation links."
+        },
+        {
+          name: "Leaderboard",
+          description: "Compare weekly points with friends through a leaderboard that displays user rankings and achievements."
+        },
+        {
+          name: "Progress Monitoring",
+          description: "Review habit consistency through daily, weekly, and monthly progress views, including activity calendars and habit reports."
+        }
+      ],
+
+      links: [
+        {
+          name: "Figma Prototype",
+          url: "https://www.figma.com/proto/ySvoyP5Mbpv4KyIO4s6UXs/HCI-W5?t=WRGjq8tvufSBGXby-1"
+        }
+      ]
+    },
     {
       title: "Mobile Banking UI/UX Design Re-Vamp\n(NFC-Based Interaction)",
       desc: "Designed a mobile banking UI/UX concept inspired by the OCTO app, focusing on seamless user flows and NFC-based interactions. The project includes key features such as login, balance checking, top-up, transfer simulation, and transaction summaries. Emphasis was placed on intuitive navigation, clean interface design, and consistent visual hierarchy to enhance usability and user experience.",
       tags: ["UI/UX", "Figma", "Prototyping"],
-      img: "./images/softeng.png"
-    },
+      img: "./images/softeng.png",
 
+      overview: "A mobile banking UI/UX redesign concept inspired by the OCTO application, exploring how NFC-based interactions can support a more seamless digital banking experience. The design focuses on intuitive navigation, clear information hierarchy, and user-friendly financial workflows.",
+
+      features: [
+        {
+          name: "User Authentication",
+          description: "Design login screens and user flows to provide a clear and accessible entry point to the mobile banking application."
+        },
+        {
+          name: "Top-Up",
+          description: "Design a top-up flow that allows users to simulate adding funds to their account."
+        },
+        {
+          name: "NFC-Based Interaction",
+          description: "Explore NFC-based interactions as an alternative approach to simplifying mobile banking activities."
+        },
+        {
+          name: "Transaction Summary",
+          description: "Display transaction information in an organized summary to help users review their financial activities."
+        }
+      ],
+      links: [
+        {
+          name: "Figma Prototype",
+          url: "https://www.figma.com/proto/YcPMh1N79WUmCt6t0Xh5bR/SoftEng-NFC?node-id=0-1&t=XckxCnLCX2CNx0fK-1",
+          icon: "figma"
+        }
+      ]
+    },
     {
       title: "Seekin' Trails - 3D Game",
       desc: "A 3D adventure and exploration game developed using Unity. Players explore different environments, interact with objects and characters, collect resources, manage inventory, and make decisions related to budgeting and savings. The game features multiple levels with interactive gameplay mechanics, resource management systems, and a storyline centered around family.",
       tags: ["Unity", "C#", "Game Development"],
-      img: "./images/gameDev.png"
-    },
+      img: "./images/gameDev.png",
 
+      overview: "Seekin' Trails is a 3D adventure and exploration game that follows a journey to reunite with family members. Through interactive environments and gameplay challenges, players learn about budgeting, saving resources, and recognizing potential scams while progressing through the story.",
+
+      features: [
+        {
+          name: "Multi-Level Exploration",
+          description: "Explore different environments, including a house, market, forest, and village, each featuring unique objectives and interactive elements."
+        },
+        {
+          name: "Interactive Objects & NPCs",
+          description: "Interact with environmental objects and non-playable characters to discover clues, complete objectives, and progress through the storyline."
+        },
+        {
+          name: "Survival & Resource Management",
+          description: "Manage resources such as food while exploring different environments and completing level objectives."
+        },
+        {
+          name: "Budgeting & Savings",
+          description: "Make resource and spending decisions throughout the adventure, introducing basic concepts of budgeting and saving."
+        },
+        {
+          name: "Story-Driven Adventure",
+          description: "Follow a family-centered storyline that connects the different levels and gives players an overarching objective to complete."
+        }
+      ],
+
+      links: [
+        {
+          name: "Gameplay Demo Video",
+          url: "https://youtu.be/Eh67pnFe0qM?si=bVVpxGOwaaSeyr7o"
+        }
+      ]
+    },
     {
       title: "Birthday Interactive Web",
       desc: "A self-initiated interactive website created as a personalized birthday experience. I developed the project independently from concept to implementation and deployment, exploring how web development can be used to turn a simple idea into a more personal and interactive digital experience.",
-      tags: ["Interactive", "Personal", "Web"],
-      img: "./images/bday.png"
+      tags: ["HTML", "CSS", "JavaScript", "Interactive Web"],
+      img: "./images/bday.png",
+
+      overview: "A self-initiated web development project that transforms a simple birthday greeting into a personalized and interactive digital experience. Developed independently from concept to deployment, the project explores the use of frontend technologies to create engaging web interactions.",
+
+      features: [
+        {
+          name: "Interactive Birthday Experience",
+          description: "Create a personalized digital birthday experience through interactive website elements."
+        },
+        {
+          name: "Personalized Content",
+          description: "Present customized birthday messages and content to make the experience more personal."
+        },
+        {
+          name: "Responsive Web Design",
+          description: "Design the website to provide an accessible browsing experience across different screen sizes."
+        }
+      ],
+
+      links: [
+        {
+          name: "Live Website",
+          url: "https://bday-nine-xi.vercel.app/",
+        },
+        {
+          name: "Source Code Repository",
+          url: "https://github.com/clstalys/bday",
+        }
+      ]
     }
+
   ],
 
   experiences: [
