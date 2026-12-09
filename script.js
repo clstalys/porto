@@ -160,7 +160,7 @@ const DATA = {
     {
       title: "UMN ECO 2026",
       desc: "A collaborative event website developed for UMN ECO 2026, combining frontend development with an initial UI/UX concept. I contributed to the website's visual direction, created supporting visual assets, and collaborated with the visual team to refine the final design.",
-      tags: ["Frontend", "ReactJS", "UI/UX", "Team Collaboration"],
+      tags: ["Frontend", "Next.js", "UI/UX", "Tailwind CSS", "Team Collaboration"],
       img: "./images/eco.png",
 
       overview: "An event website developed to present and communicate a series of environmental-themed events organized by UMN ECO 2026. The website provides visitors with information about event activities, schedules, and upcoming programs through an engaging visual interface.",
