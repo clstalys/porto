@@ -2160,3 +2160,78 @@ body::after {
     font-size: 0.82rem;
   }
 }
+/* MODAL CONTENT SECTIONS */
+
+.modal-section {
+  margin-top: 1.8rem;
+  text-align: left;
+}
+
+.modal-section-title {
+  margin-bottom: 0.8rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: var(--blue-muted);
+}
+
+#modal-project-overview {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+
+#modal-project-features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.modal-feature-item strong {
+  color: var(--accent-bright);
+  font-size: 0.85rem;
+}
+
+.modal-feature-item p {
+  margin-top: 0.2rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+.resource-disabled {
+  cursor: default;
+  opacity: 0.65;
+}
+
+.resource-disabled .resource-arrow {
+  font-size: 0.65rem;
+  white-space: nowrap;
+}
+/* Coming Soon Resource */
+
+.project-resource-item.coming-soon {
+  cursor: default;
+  opacity: 0.75;
+}
+
+.project-resource-item.coming-soon:hover {
+  background: rgba(36, 60, 96, 0.45);
+  border-color: rgba(142, 165, 191, 0.15);
+  transform: none;
+}
+
+.resource-status {
+  display: inline-block;
+  margin-top: 0.6rem;
+  padding: 0.25rem 0.65rem;
+
+  font-size: 0.65rem;
+  font-weight: 700;
+
+  color: var(--accent-bright);
+  background: rgba(200, 184, 154, 0.15);
+
+  border: 1px solid rgba(200, 184, 154, 0.25);
+  border-radius: 999px;
+}
