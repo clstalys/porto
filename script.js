@@ -1,17 +1,17 @@
 const DATA = {
   tools: [
-    { icon: "./images/tools/communication.png", hoverIcon: "./images/tools/communication-hover.png", name: "Communications" },
-    { icon: "./images/tools/leadership.png", hoverIcon: "./images/tools/leadership-hover.png", name: "Leadership" },
-    { icon: "./images/tools/public-speaking.png", hoverIcon: "./images/tools/public-speaking-hover.png", name: "Public Speaking" },
-    { icon: "./images/tools/teamwork.png", hoverIcon: "./images/tools/teamwork-hover.png", name: "Teamwork" },
-    { icon: "./images/tools/html.png", hoverIcon: "./images/tools/html-hover.png", name: "HTML CSS" },
-    { icon: "./images/tools/linux.png", hoverIcon: "./images/tools/linux-hover.png", name: "Linux" },
+    { icon: "./images/tools/html.png", hoverIcon: "./images/tools/html-hover.png", name: "HTML - CSS" },
     { icon: "./images/tools/nodejs.png", hoverIcon: "./images/tools/nodejs-hover.png", name: "NodeJS" },
     { icon: "./images/tools/react.png", hoverIcon: "./images/tools/react-hover.png", name: "React" },
     { icon: "./images/tools/electron.png", hoverIcon: "./images/tools/electron-hover.png", name: "Electron" },
     { icon: "./images/tools/mysql.png", hoverIcon: "./images/tools/mysql-hover.png", name: "MySQL" },
     { icon: "./images/tools/figma.png", hoverIcon: "./images/tools/figma-hover.png", name: "Figma" },
-    { icon: "./images/tools/git.png", hoverIcon: "./images/tools/git-hover.png", name: "Git" }
+    { icon: "./images/tools/git.png", hoverIcon: "./images/tools/git-hover.png", name: "Git" },
+    { icon: "./images/tools/linux.png", hoverIcon: "./images/tools/linux-hover.png", name: "Linux" },
+    { icon: "./images/tools/communication.png", hoverIcon: "./images/tools/communication-hover.png", name: "Communications" },
+    { icon: "./images/tools/leadership.png", hoverIcon: "./images/tools/leadership-hover.png", name: "Leadership" },
+    { icon: "./images/tools/public-speaking.png", hoverIcon: "./images/tools/public-speaking-hover.png", name: "Public Speaking" },
+    { icon: "./images/tools/teamwork.png", hoverIcon: "./images/tools/teamwork-hover.png", name: "Teamwork" }
   ],
 
   projects: [
