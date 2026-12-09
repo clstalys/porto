@@ -1892,3 +1892,271 @@ body::after {
     left: 0;
   }
 }
+
+
+/* =========================
+   PROJECT EXPLORE BUTTON
+========================= */
+
+.proj-explore-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.6rem;
+
+  background: var(--accent-bright);
+  color: var(--navy);
+
+  border: 1px solid var(--accent-bright);
+  border-radius: 999px;
+
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.proj-explore-btn span {
+  font-size: 1.1rem;
+  transition: transform 0.25s ease;
+}
+
+.proj-explore-btn:hover {
+  background: transparent;
+  color: var(--accent-bright);
+  border-color: var(--accent);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.proj-explore-btn:hover span {
+  transform: translate(3px, -3px);
+}
+
+
+/* =========================
+   PROJECT RESOURCES MODAL
+========================= */
+
+.project-modal[hidden] {
+  display: none !important;
+}
+
+.project-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 1.5rem;
+
+  background: rgba(3, 8, 20, 0.82);
+  backdrop-filter: blur(10px);
+
+  animation: modalFadeIn 0.25s ease;
+}
+
+.project-modal-content {
+  position: relative;
+
+  width: 100%;
+  max-width: 560px;
+  max-height: 85vh;
+  overflow-y: auto;
+
+  padding: 2.5rem;
+
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(91, 43, 145, 0.18),
+      transparent 45%
+    ),
+    var(--navy-mid);
+
+  border: 1px solid rgba(200, 184, 154, 0.3);
+  border-radius: 1.5rem;
+
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+
+  animation: modalSlideUp 0.3s ease;
+}
+
+
+/* Close Button */
+
+.project-modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1.2rem;
+
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--navy-light);
+  color: var(--text-muted);
+
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 50%;
+
+  font-size: 1.5rem;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.project-modal-close:hover {
+  background: var(--accent);
+  color: var(--navy);
+  transform: rotate(90deg);
+}
+
+
+/* Modal Heading */
+
+#modal-project-title {
+  padding-right: 2rem;
+
+  font-family: 'Syne', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 800;
+
+  line-height: 1.3;
+  color: var(--accent-bright);
+}
+
+.modal-subtitle {
+  margin-top: 0.6rem;
+  margin-bottom: 1.8rem;
+
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+
+  color: var(--blue-muted);
+}
+
+
+/* Resource List */
+
+.project-resource-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+/* Individual resource link */
+
+.project-resource-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+
+  padding: 1rem 1.2rem;
+
+  background: rgba(36, 60, 96, 0.45);
+  border: 1px solid rgba(142, 165, 191, 0.15);
+  border-radius: 0.9rem;
+
+  color: var(--white);
+  text-decoration: none;
+
+  transition: all 0.25s ease;
+}
+
+.project-resource-item:hover {
+  background: var(--navy-light);
+  border-color: var(--accent);
+  transform: translateX(5px);
+}
+
+.project-resource-item .resource-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--accent-bright);
+}
+
+.project-resource-item .resource-description {
+  margin-top: 0.25rem;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.project-resource-item .resource-arrow {
+  flex-shrink: 0;
+  color: var(--accent);
+  font-size: 1.1rem;
+  transition: transform 0.2s ease;
+}
+
+.project-resource-item:hover .resource-arrow {
+  transform: translate(3px, -3px);
+}
+
+
+/* Modal Animations */
+
+@keyframes modalFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* =========================
+   PROJECT MODAL RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+  .proj-explore-btn {
+    margin-top: 1.2rem;
+    padding: 0.75rem 1.4rem;
+    font-size: 0.8rem;
+  }
+
+  .project-modal {
+    padding: 1rem;
+  }
+
+  .project-modal-content {
+    padding: 2rem 1.3rem;
+    max-height: 88vh;
+    border-radius: 1.2rem;
+  }
+
+  #modal-project-title {
+    font-size: 1.3rem;
+  }
+
+  .project-resource-item {
+    padding: 0.9rem 1rem;
+  }
+
+  .project-resource-item .resource-name {
+    font-size: 0.82rem;
+  }
+}
