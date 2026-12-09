@@ -21,17 +21,17 @@ const DATA = {
       tags: ["Electron", "Desktop Apps", "Personal"],
       img: "./images/whatsNow.png"
     },
+        {
+      title: "Inventory Management System",
+      desc: "A web-based inventory management system developed using Node.js and MySQL to manage products, suppliers, and transactions efficiently. The system includes features such as authentication, product management, transaction tracking (stock in/out), and real-time dashboard analytics. It also integrates Cloudinary for media handling and provides reporting features such as printable dashboards and transaction logs.",
+      tags: ["NodeJS", "MYSQL", "Express.js", "Cloudinary"],
+      img: "./images/inventory.png"
+    },
     {
       title: "Interactive Exploration Game\n(Ucup Menjelajah Nusantara)",
       desc: "An interactive exploration game built with ReactJS where players navigate across multiple locations such as beaches, mountains, lakes, temples, and homes. The game integrates dynamic mechanics including character status management (hunger, energy, happiness, cleanliness), inventory systems, and time-based events. Players must balance resources while completing activities, exploring areas, and collecting items to achieve optimal daily scores.",
       tags: ["ReactJS", "JavaScript", "CSS", "Game Logic"],
       img: "./images/ucup.png"
-    },
-    {
-      title: "Inventory Management System",
-      desc: "A web-based inventory management system developed using Node.js and MySQL to manage products, suppliers, and transactions efficiently. The system includes features such as authentication, product management, transaction tracking (stock in/out), and real-time dashboard analytics. It also integrates Cloudinary for media handling and provides reporting features such as printable dashboards and transaction logs.",
-      tags: ["NodeJS", "MYSQL", "Express.js", "Cloudinary"],
-      img: "./images/inventory.png"
     },
     {
       title: "UMN ECO 2026",
@@ -41,8 +41,8 @@ const DATA = {
     },
     {
       title: "ReVamp RealBudget Application",
-      desc: "RealBudget is a UI/UX redesign of a personal finance application, focused on improving usability and introducing an envelope budgeting approach. The redesign helps users plan their spending by allocating income into categories and clearly tracking the remaining budget for each category. Cr: RealBudget on PlayStore.",
-      tags: ["UI/UX", "Figma", "Prototyping"],
+      desc: "RealBudget is a personal finance application redesigned to improve usability through an envelope budgeting approach. It helps users manage their monthly income by allocating funds into different spending categories, tracking transactions, monitoring remaining budgets, and viewing spending analytics. Initially developed as a UI/UX redesign project, RealBudget was further developed into an Android application using Kotlin and Jetpack Compose, with Supabase integration for database management. Cr: RealBudget on PlayStore.",
+      tags: ["UI/UX", "Kotlin", "Supabase"],
       img: "./images/realBudget.png"
     },
     {
@@ -50,6 +50,12 @@ const DATA = {
       desc: "Designed a mobile banking UI/UX concept inspired by the OCTO app, focusing on seamless user flows and NFC-based interactions. The project includes key features such as login, balance checking, top-up, transfer simulation, and transaction summaries. Emphasis was placed on intuitive navigation, clean interface design, and consistent visual hierarchy to enhance usability and user experience.",
       tags: ["UI/UX", "Figma", "Prototyping"],
       img: "./images/softeng.png"
+    },
+    {
+      title: "Seekin' Trails - 3D Game",
+      desc: "A 3D adventure and exploration game developed using Unity. Players explore different environments, interact with objects and characters, collect resources, manage inventory, and make decisions related to budgeting and savings. The game features multiple levels with interactive gameplay mechanics, resource management systems, and a storyline centered around family.",
+      tags: ["Unity", "C#", "Game Development"],
+      img: "./images/gameDev.png"
     },
     {
       title: "Birthday Interactive Web",
@@ -79,7 +85,7 @@ const DATA = {
     {
       org: "STUKM (Serah Terima Tahunan UKM)",
       year: "2026",
-      date: "Mar 26 – Present",
+      date: "Mar 26 – Nov 26",
       role: "Event Coordinator",
       left: "Coordinating the annual handover event for STUKM, overseeing the planning and preparation of the program while coordinating the event team.",
       right: "Strengthening my leadership, communication, and coordination skills by managing the team and ensuring the event is well-prepared through collaboration and problem-solving."
@@ -99,22 +105,22 @@ const DATA = {
       role: "Person In Charge",
       left: "Led the orientation program for 20+ new students, overseeing program planning, team coordination, and overall event execution.",
       right: "Strengthened my leadership, communication, and problem-solving skills by coordinating teams and ensuring the program ran smoothly under pressure."    },
-    {
-      org: "UMN Festival",
-      year: "2025",
-      date: "Mar 25 – Nov 25",
-      role: "Accomodation Team Member",
-      left: "Responsible for preparing and managing logistical needs for participants and committee members, ensuring all facilities and resources were properly arranged before and during the event.",
-      right: "Strong coordination, problem-solving skills, gained experience in teamwork, time management, and ensuring operational readiness throughout the event."
-    },
-    {
-      org: "Manifest & Mentoring UMN",
-      year: "2024-2025",
-      date: "Oct 24 – Oct 25",
-      role: "Administration Team Member",
-      left: "Started as part of the committee in MANIFEST 2024 and continued in the Mentoring Program under Student Development UMN in 2025. Responsible for supporting administrative coordination, managing participant data, organizing documentation, and assisting in maintaining the overall flow of the program.",
-      right: "Demonstrated continuity and commitment by contributing across multiple program periods. Strengthened organizational, administrative, and data management skills while ensuring structured documentation and smooth program execution in a team-based environment."
-    },
+    // {
+    //   org: "UMN Festival",
+    //   year: "2025",
+    //   date: "Mar 25 – Nov 25",
+    //   role: "Accomodation Team Member",
+    //   left: "Responsible for preparing and managing logistical needs for participants and committee members, ensuring all facilities and resources were properly arranged before and during the event.",
+    //   right: "Strong coordination, problem-solving skills, gained experience in teamwork, time management, and ensuring operational readiness throughout the event."
+    // },
+    // {
+    //   org: "Manifest & Mentoring UMN",
+    //   year: "2024-2025",
+    //   date: "Oct 24 – Oct 25",
+    //   role: "Administration Team Member",
+    //   left: "Started as part of the committee in MANIFEST 2024 and continued in the Mentoring Program under Student Development UMN in 2025. Responsible for supporting administrative coordination, managing participant data, organizing documentation, and assisting in maintaining the overall flow of the program.",
+    //   right: "Demonstrated continuity and commitment by contributing across multiple program periods. Strengthened organizational, administrative, and data management skills while ensuring structured documentation and smooth program execution in a team-based environment."
+    // },
     {
       org: "Carrer Development Center UMN",
       year: "2024-2025",
