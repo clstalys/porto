@@ -233,6 +233,70 @@ document.getElementById('connect-grid').innerHTML = `
   const prevBtn = document.getElementById('proj-prev');
   const nextBtn = document.getElementById('proj-next');
 
+    // ===== PROJECT RESOURCES MODAL =====
+    const exploreBtn = document.getElementById('proj-explore-btn');
+    const projectModal = document.getElementById('project-modal');
+    const modalClose = document.getElementById('project-modal-close');
+    const modalTitle = document.getElementById('modal-project-title');
+    const resourceList = document.getElementById('project-resource-list');
+
+    function openProjectModal() {
+      const project = DATA.projects[current];
+
+      modalTitle.textContent = project.title;
+      resourceList.innerHTML = '';
+
+      if (!project.links || project.links.length === 0) {
+        resourceList.innerHTML = `
+          <p class="resource-description">
+            Project resources will be available soon.
+          </p>
+        `;
+      } else {
+        project.links.forEach(resource => {
+          const link = document.createElement('a');
+
+          link.href = resource.url;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.className = 'project-resource-item';
+
+          link.innerHTML = `
+            <div>
+              <div class="resource-name">${resource.name}</div>
+              <div class="resource-description">
+                ${resource.description}
+              </div>
+            </div>
+            <span class="resource-arrow">↗</span>
+          `;
+
+          resourceList.appendChild(link);
+        });
+      }
+
+      projectModal.hidden = false;
+    }
+
+    function closeProjectModal() {
+      projectModal.hidden = true;
+    }
+
+    exploreBtn.addEventListener('click', openProjectModal);
+    modalClose.addEventListener('click', closeProjectModal);
+
+    projectModal.addEventListener('click', (e) => {
+      if (e.target === projectModal) {
+        closeProjectModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !projectModal.hidden) {
+        closeProjectModal();
+      }
+    });
+
   // ===== RENDER CARDS =====
   DATA.projects.forEach((p, i) => {
     track.innerHTML += `
@@ -308,12 +372,8 @@ document.getElementById('connect-grid').innerHTML = `
     d.addEventListener('click', () => go(+d.dataset.i));
   });
 
-  cards.forEach((card, i) => {
-    card.addEventListener('click', () => {
-      if (items[i].img) {
-        window.open(items[i].img, '_blank');
-      }
-    });
+    cards.forEach((card, i) => {
+    card.addEventListener('click', () => go(i));
   });
 
   let startX = 0;
